@@ -1,0 +1,16 @@
+{
+    "name": "joystick01",
+    "meta": {},
+    "editor": "blocksprj",
+    "pubId": "",
+    "pubCurrent": false,
+    "target": "microbit",
+    "targetVersion": "6.0.19",
+    "id": "f23b625e-9c4c-4915-32f2-6490e46ae7ab",
+    "recentUse": 1723789606,
+    "modificationTime": 1723789606,
+    "path": "joystick01",
+    "cloudCurrent": false,
+    "saveId": null,
+    "githubCurrent": false
+}
